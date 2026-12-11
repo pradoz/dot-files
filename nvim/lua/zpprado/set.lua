@@ -54,7 +54,12 @@ vim.o.undofile = true
 
 vim.o.clipboard = "unnamedplus"
 
-vim.opt_local.formatoptions:remove({ 'r', 'o' })
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "*",
+  callback = function()
+    vim.opt_local.formatoptions:remove({ 'r', 'o' })
+  end,
+})
 
 if vim.fn.has('wsl') == 1 then
     vim.g.clipboard = {

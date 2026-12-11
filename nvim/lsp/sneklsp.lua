@@ -12,6 +12,8 @@ return {
   capabilities = vim.lsp.protocol.make_client_capabilities(),
   on_attach = function(client, bufnr)
     vim.notify("sneklsp attached to buffer " .. bufnr, vim.log.levels.INFO)
+    -- enable auto-showing completions as you type
+    vim.lsp.completion.enable(true, client.id, bufnr, { autotrigger = true })
   end,
   root_dir = vim.fs.dirname(
     vim.fs.find({ "pyproject.toml", "setup.py", ".git" }, { upward = true })[1]

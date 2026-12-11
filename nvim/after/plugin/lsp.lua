@@ -2,10 +2,12 @@
 vim.lsp.enable('rust_analyzer')
 vim.lsp.enable('lua_ls')
 -- vim.lsp.enable('basedpyright')
--- vim.lsp.enable('gopls')
+vim.lsp.enable('gopls')
 vim.lsp.enable('clangd')
--- vim.lsp.enable('ts_ls')
+vim.lsp.enable('ts_ls')
 -- vim.lsp.enable('sneklsp')
+vim.lsp.enable('pylsp')
+vim.lsp.enable('zls')
 
 
 vim.api.nvim_create_autocmd("LspAttach", {

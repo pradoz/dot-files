@@ -10,12 +10,13 @@ vim.keymap.set('n', '[q', ':cprev<CR>')
 vim.keymap.set('n', ']q', ':cnext<CR>')
 
 
-vim.keymap.set('n', '<BS>p', ':!python3 %<CR>')
+vim.keymap.set('n', '<BS>p', ':!time python3 %<CR>')
 vim.keymap.set('n', '<BS>b', ':!bash %<CR>')
-vim.keymap.set('n', '<BS>c', ':!clip.exe < %<CR>')
+vim.keymap.set('n', '<BS>c', ':%y+<CR>')
 vim.keymap.set('n', '<BS>x', ':!chmod +x %')
 vim.keymap.set('n', '<BS>w', ':w<CR>')
 vim.keymap.set('n', '<BS>s', ':so<CR>')
+vim.keymap.set('n', '<BS>q', ':!./run 1.sql<CR>')
 vim.keymap.set('n', '<BS>z', ':<C-z><CR>')
 
 vim.keymap.set('n', '<Del>', ':')
